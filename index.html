@@ -1,0 +1,329 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lanvy Phan</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Caveat:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- top -->
+  <nav>
+    <span class="logo">Lanvy Phan</span>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- starting page -->
+  <section class="hero">
+
+    <!-- cafe part -->
+    <div class="hero-bg" style="background-image: url('images/cafe.jpg')"></div>
+    <div class="hero-overlay"></div>
+    <img src="images/coffee.png" class="prop prop-coffee" alt=""/>
+    <img src="images/croissant.png" class="prop prop-croissant" alt=""/>
+    <img src="images/teacup.png" class="prop prop-teacup" alt=""/>
+    <img src="images/coffeebeans.png" class="prop prop-coffeebeans" alt=""/>
+
+    <!-- chalkboard -->
+    <div class="board-wrap">
+      <div class="board-hinges"><span></span><span></span></div>
+      <div class="chalkboard">
+        <div class="chalk">
+          <p class="chalk-small"> Today's Cafe Special </p>
+          <h1>Lanvy Phan</h1>
+          <div class="chalk-line"></div>
+          <p class="chalk-sub">Data Science & Computer Science</p>
+          <div class="chalk-line"></div>
+          <div class="chalk-btns">
+            <a href="#projects">My Work</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <p class="chalk-foot">University of Virginia</p>
+          <span class="d d1">★</span>
+          <span class="d d2">★</span>
+          <span class="d d3">★</span>
+          <span class="d d4">★</span>
+        </div>
+      </div>
+      <div class="board-legs"><span></span><span></span></div>
+    </div>
+
+  </section>
+
+  <!-- about (menu) -->
+  <section id="about">
+    <p class="section-label">— About Me</p>
+    <div class="menu-card">
+      <div class="menu-card-title">
+        <h2>Meet the Regular</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="photo-frame">
+            <img src="images/headshot.png" alt="Lanvy" onerror="this.parentElement.classList.add('empty')"/>
+            <span class="photo-fallback">✦</span>
+          </div>
+          <span class="tag">UVA</span>
+          <span class="tag pink">3.82 GPA</span>
+        </div>
+        <div class="about-right">
+          <p>Hi! I am a Data Science and Computer Science student at the University of Virginia. I'm interested in keeping systems and infrastructure secure while automating the work that makes that possible.</p>
+          <p>Most of the time you can find me with an iced coffee in hand! I also love being a part of Girls Who Code and ML@UVA.</p>
+          <div class="tags">
+            <span>Cybersecurity</span><span>Data Science</span><span>Full-Stack</span><span>Machine Learning</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- experience (timeline) -->
+  <section id="experience">
+    <p class="section-label">— Experience</p>
+    <h2 class="section-h2">How I Got Here</h2>
+    <div class="timeline">
+      
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <div>
+              <h3>Incoming Cyber Security Intern</h3>
+              <p class="co">Wells Fargo</p>
+            </div>
+            <span class="tl-date">Summer 2026</span>
+          </div>
+          <ul>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <div>
+              <h3>Cyber Security Intern</h3>
+              <p class="co">PBS <span class="now">current</span></p>
+            </div>
+            <span class="tl-date">Feb 2026 – Present</span>
+          </div>
+          <ul>
+            <li>Reviewed data privacy and security policies (NIST) to support compliance and identify risk areas</li>
+            <li>Assessed internal systems for data protection alignment, documenting gaps</li>
+            <li>Supported development of an age-based privacy gate by documenting requirements and compliance risks</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <div>
+              <h3>Software Engineer Intern</h3>
+              <p class="co">Unissant</p>
+            </div>
+            <span class="tl-date">Jun – Aug 2025</span>
+          </div>
+          <ul>
+            <li>Built an automated image captioning & tagging pipeline with Agno Agents — 500+ AWS S3 images per batch, cutting manual review time by 60%</li>
+            <li>Integrated AWS S3 with Pinecone Knowledge Bases for semantic image search via natural language</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <div>
+              <h3>Cyber Security Intern</h3>
+              <p class="co">PBS</p>
+            </div>
+            <span class="tl-date">May – Aug 2025</span>
+          </div>
+          <ul>
+            <li>Maintained inventories for 500+ assets and vulnerabilities in a centralized risk register</li>
+            <li>Built Python scripts to extract & process weekly CVE data from 3+ sources, reducing workload by 40%</li>
+            <li>Automated security metric reporting in Power BI, speeding up remediation by 30%</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <div>
+              <h3>Undergraduate Research Assistant</h3>
+              <p class="co">University of Virginia</p>
+            </div>
+            <span class="tl-date">Mar – Aug 2025</span>
+          </div>
+          <ul>
+            <li>Researched provenance-based threat detection in Kubernetes clusters using KubeHound</li>
+            <li>Configured a local Kubernetes cluster and integrated provenance data for security monitoring</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <div>
+              <h3>Cyber Security Intern</h3>
+              <p class="co">Widelity</p>
+            </div>
+            <span class="tl-date">Jun – Aug 2023</span>
+          </div>
+          <ul>
+            <li>Wrote cybersecurity guidelines proposal aligned with NIST and ISO 27001 standards</li>
+            <li>Engineered a phishing simulation targeting 100+ employees — 18% click-through rate</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- projects (recipes) -->
+  <section id="projects" class="projects-section">
+    <p class="section-label">— Projects</p>
+    <h2 class="section-h2">From The Kitchen</h2>
+    <div class="projects-grid">
+
+      <div class="recipe-card">
+        <div class="recipe-top">
+          <p class="recipe-label">Recipe No. 01</p>
+          <div class="recipe-rule"></div>
+        </div>
+        <h3>Volunteer Sheet<br/>for Computers4Kids</h3>
+        <p class="recipe-ingredients">JavaScript · Google Apps Script</p>
+        <div class="recipe-dotted"></div>
+        <p class="recipe-desc">Streamlined volunteer sign-in with automated data logging, real-time timestamping, and CSV downloads. Cut sign-in time by 30%.</p>
+        <a href="https://github.com/lanvyp/VolunteerSignInSheet" class="recipe-link">View Project →</a>
+      </div>
+
+      <div class="recipe-card">
+        <div class="recipe-top">
+          <p class="recipe-label">Recipe No. 02</p>
+          <div class="recipe-rule"></div>
+        </div>
+        <h3>Motion</h3>
+        <p class="recipe-ingredients">Python · React · Flask · Pandas · NumPy</p>
+        <div class="recipe-dotted"></div>
+        <p class="recipe-desc">Full-stack app generating movie & song recommendations. Cosine similarity on 5,000+ titles + Spotify API for playlist recommendations.</p>
+        <a href="https://github.com/ja9-z/motion" class="recipe-link">View Project →</a>
+      </div>
+
+      <div class="recipe-card featured">
+        <div class="recipe-top">
+          <p class="recipe-label">Recipe No. 03 | Chef's Pick</p>
+          <div class="recipe-rule"></div>
+        </div>
+        <h3>PennyPals</h3>
+        <p class="recipe-ingredients">JavaScript · React Native · Express.js</p>
+        <div class="recipe-dotted"></div>
+        <p class="recipe-desc">Mobile app for managing shared expenses and money goals with friends. Custom Express.js APIs with dynamic contributions and real-time updates.</p>
+        <a href="https://github.com/xustanley/pennypals" class="recipe-link">View Project →</a>
+      </div>
+
+      <div class="recipe-card">
+        <div class="recipe-top">
+          <p class="recipe-label">Recipe No. 04</p>
+          <div class="recipe-rule"></div>
+        </div>
+        <h3>JanAI</h3>
+        <p class="recipe-ingredients">React · Google Gemini API · JavaScript</p>
+        <div class="recipe-dotted"></div>
+        <p class="recipe-desc">Vibe-athon app where students take a picture of a campus mess, Google Gemini auto-generates a cleaning task with severity level, and custodians get it instantly.</p>
+        <a href="https://github.com/SzetoBen/JanAI" class="recipe-link">View Project →</a>
+      </div>
+
+      <div class="recipe-card">
+        <div class="recipe-top">
+          <p class="recipe-label">Recipe No. 05</p>
+          <div class="recipe-rule"></div>
+        </div>
+        <h3>Age Assurance with Handsize</h3>
+        <p class="recipe-ingredients"></p>
+        <div class="recipe-dotted"></div>
+        <p class="recipe-desc">Currently in development.</p>
+        <a href="#" class="recipe-link"></a>
+      </div>
+
+      <div class="recipe-card">
+        <div class="recipe-top">
+          <p class="recipe-label">Recipe No. 06</p>
+          <div class="recipe-rule"></div>
+        </div>
+        <h3>UPCOMING</h3>
+        <p class="recipe-ingredients"></p>
+        <div class="recipe-dotted"></div>
+        <p class="recipe-desc"></p>
+        <a href="#" class="recipe-link"></a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- skills (more chalkboard mabye?) -->
+  <section id="skills">
+    <p class="section-label">— Skills</p>
+    <h2 class="section-h2">Today's Menu</h2>
+    <div class="cb-menu">
+      <p class="cb-menu-sub"> What I Bring To The Table</p>
+      <div class="cb-cat">
+        <p class="cb-cat-title">Languages</p>
+        <div class="cb-pills">
+          <span>Python</span><span>Java</span><span>C</span><span>JavaScript</span><span>R</span><span>HTML</span>
+        </div>
+      </div>
+      <div class="cb-dots">· · · · · · · · · · · · · · · · · ·</div>
+      <div class="cb-cat">
+        <p class="cb-cat-title">Frameworks & Tools</p>
+        <div class="cb-pills">
+          <span>React</span><span>React Native</span><span>Flask</span><span>Express.js</span><span>NumPy</span><span>Pandas</span><span>Seaborn</span><span>Git</span><span>Kubernetes</span><span>Power BI</span>
+        </div>
+      </div>
+      <div class="cb-dots">· · · · · · · · · · · · · · · · · ·</div>
+      <div class="cb-cat">
+        <p class="cb-cat-title">Activities and Societies</p>
+        <div class="cb-pills">
+          <span>ML @ UVA</span><span>Girls Who Code</span><span>Data Science & Analytics Club</span><span>Computer4Kids Volunteer</span><span>Kappa Theta Pi</span><span>Alpha Chi Omega</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact (**future iteration maybe make it look more like napkin) -->
+  <section id="contact">
+    <p class="section-label">— Contact</p>
+    <div class="napkin">
+      <img src="images/matcha.png" class="contact-drink" alt=""/>
+      <h2>Grab a Coffee With Me!</h2>
+      <div class="contact-links">
+        <a href="mailto:lanvyphan1230@gmail.com" class="contact-btn">✉ lanvyphan1230@gmail.com</a>
+        <a href="https://github.com/lanvyp" target="_blank" class="contact-btn">github.com/lanvyp</a>
+        <a href="https://www.linkedin.com/in/lanvy-phan-8220a0281/" target="_blank" class="contact-btn">linkedin.com/in/lanvy-phan-8220a0281/</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+  Lanvy Phan
+  <br/>
+  <small>Illustrations via Pinterest | All rights belong to original artists</small>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>
