@@ -1,11 +1,3 @@
-// ---------------------------------------------------------------
-// Matchbooks for the "Strike a match" section.
-// Edit this list to change the labels, colors, notes, or positions.
-//   x, y  = where it sits on the board (percent from the top-left)
-//   r     = tilt in degrees
-//   tall  = true for the upright matchbook shape
-//   link, linkText = optional link shown under the note
-// ---------------------------------------------------------------
 const matchbooks = [
   { label: "projects", color: "#23324F", text: "#EEF0F5", x: 4, y: 6, r: -4, tall: false,
     note: "A site privacy scanner, a Linux hardening lab, a movie and song recommender, and an age check that uses your hand size.",
@@ -21,7 +13,8 @@ const matchbooks = [
     note: "Cyber security at Wells Fargo and PBS (twice), and software engineering at Unissant.",
     link: "#work", linkText: "see my experience" },
   { label: "videography", color: "#AFC8DF", x: 83, y: 32, r: -6, tall: true,
-    note: "I make cinematic videos of my trips. Living in Europe this semester means a lot of footage." },
+    note: "I make cinematic videos of my trips. Living in Europe this semester means a lot of footage.",
+    link: "https://lanvyp.framer.website/", linkText: "see my videos" },
   { label: "study abroad", color: "#7090C0", text: "#F4F6FB", x: 6, y: 64, r: -3, tall: true,
     note: "Fall 2026 in Valencia, Spain, living with a Spanish host mom." },
   { label: "clubs", color: "#CDC2DB", x: 24, y: 76, r: 4, tall: false,
@@ -88,6 +81,8 @@ for (let index = 0; index < matchbooks.length; index++) {
         goLink.href = book.link;
         goLink.textContent = book.linkText;
         if (book.link.endsWith(".pdf")) {
+          goLink.target = "_blank";
+        } else if (book.link.startsWith("http")) {
           goLink.target = "_blank";
         }
         noteBox.appendChild(document.createElement("br"));
